@@ -1,0 +1,9 @@
+*   9bfd438 (HEAD -> main, tag: v1.0, upstream/main, upstream/HEAD, origin/main, origin/HEAD) Merge pull request #2 from shipazu165-dev/feature/calculator
+|\  
+| * 4e18f05 (upstream/feature/calculator, origin/feature/calculator, feature/calculator) feat: add calculator function
+|/  
+*   60b7d9b Merge pull request #1 from shipazu165-dev/feature/add_contributor
+|\  
+| * 1422da1 (upstream/feature/add_contributor, origin/feature/add_contributor, feature/add_contributor) docs: describe contribution from the copy
+|/  
+* 11cb682 docs: add contributors table
